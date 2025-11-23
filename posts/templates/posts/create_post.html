@@ -1,0 +1,7 @@
+<h2>Create Post</h2>
+<form method="POST" enctype="multipart/form-data">
+  {% csrf_token %}
+  Text: <textarea name="text"></textarea><br>
+  Image: <input type="file" name="image"><br>
+  <button>Post</button>
+</form>

@@ -1,0 +1,13 @@
+<h2>Hello, {{ profile_user.username }}</h2>
+
+<a href="http://127.0.0.1:8000/post/">Post</a>
+
+{% for post in posts %}
+    <div class="card">
+        <p>{{ post.text }}</p>
+        {% if post.image %}
+            <img src="{{ post.image.url }}" width="200">
+        {% endif %}
+        <p><small>Posted at: {{ post.created_at|date:"d M Y H:i" }}</small></p>
+    </div>
+{% endfor %}
